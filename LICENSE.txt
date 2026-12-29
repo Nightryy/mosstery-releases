@@ -1,0 +1,36 @@
+MOSSTERY LICENSE
+
+Copyright (c) 2026 Nightry. All rights reserved.
+
+This license covers the Mosstery client for Windows and the Mosstery server
+(the "Software").
+
+1. You may, free of charge:
+   - download, install and use the Software on any number of devices, privately
+     and at work,
+   - run your own server for yourself and others,
+   - pass on the unmodified installer or server package, free of charge and
+     together with this license.
+
+2. Without the author's permission you may not:
+   - sell the Software or charge for making it available,
+   - modify the Software or distribute modified versions,
+   - reverse engineer the Software, except where the law allows it and this
+     cannot be excluded by contract,
+   - present the Software as your own or remove author and license notices.
+
+3. Third-party libraries have their own licenses, whose texts are included with
+   the Software. This license does not limit the rights they grant. Where such a
+   license requires it, you may modify that library for your own use, run the
+   Software with it, and reverse engineer the Software to debug such changes.
+
+4. Messages, files and calls belong to the people who create them. The author of
+   the Software has no access to them and is not responsible for them. Each
+   server is the responsibility of the person who runs it.
+
+5. The Software is provided "as is", without warranty. It has not had an
+   independent security audit. To the extent permitted by law, the author is not
+   liable for damages arising from its use, including loss of data. This does
+   not limit consumer rights or liability that cannot be excluded by law.
+
+6. The license has no time limit. It ends if its terms are breached.

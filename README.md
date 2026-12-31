@@ -6,9 +6,11 @@ Lightweight, modern voice and text chat, with a server you run yourself.
 
 **[Download for Windows](https://github.com/Nightryy/mosstery-releases/releases/latest)** (10 or 11, 64-bit): the file `Mosstery_…_x64-setup.exe`
 
-## Server
+The client can also run a server on your computer: choose "Run a server on this computer" on the start screen. The file `Mosstery-with-server_…_x64-setup.exe` has the server part inside, and the ordinary one downloads it when needed.
 
-For Linux (x86-64) with Docker, installed with one command. On Ubuntu, Docker is installed automatically.
+## Server for Linux
+
+Works around the clock and does not need the client. For Linux (x86-64) with Docker, installed with one command. On Ubuntu, Docker is installed automatically.
 
 ```bash
 bash <(curl -fsSL https://github.com/Nightryy/mosstery-releases/releases/latest/download/get.sh)
